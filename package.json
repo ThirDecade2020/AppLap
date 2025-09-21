@@ -1,0 +1,9 @@
+{
+  "name": "favorite-colors-app",
+  "version": "1.0.0",
+  "description": "A simple web app to collect favorite colors and display a leaderboard.",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js"
+  }
+}
